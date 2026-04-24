@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:oisis2/screens/auth/register/register_screen.dart';
 import 'login_controller.dart';
 
 class LoginScreen extends StatelessWidget {
@@ -21,7 +22,7 @@ class LoginScreen extends StatelessWidget {
         ),
       ),
       body: SafeArea(
-        child: SingleChildScrollView(   // ✅ بدل ListView
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(16.0),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -42,7 +43,7 @@ class LoginScreen extends StatelessWidget {
               ),
               const SizedBox(height: 36),
 
-              // Email
+
               const Text('EMAIL ADDRESS',
                   style: TextStyle(
                     fontSize: 11,
@@ -71,7 +72,7 @@ class LoginScreen extends StatelessWidget {
               ),
               const SizedBox(height: 20),
 
-              // Password
+
               const Text('PASSWORD',
                   style: TextStyle(
                     fontSize: 11,
@@ -109,7 +110,7 @@ class LoginScreen extends StatelessWidget {
               )),
               const SizedBox(height: 32),
 
-              // Button
+
               Obx(() => SizedBox(
                 width: double.infinity,
                 height: 54,
@@ -220,7 +221,7 @@ class LoginScreen extends StatelessWidget {
               const SizedBox(height: 16),
 
               TextButton(
-                onPressed: () => Get.toNamed('/register'),
+                onPressed: () => Get.off(RegisterScreen()),
                 child: const Text(
                   "Don't have an account? Register",
                   style: TextStyle(
